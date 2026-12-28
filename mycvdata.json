@@ -19,7 +19,7 @@
       "country": "Philippines"
     },
     "phone": "",
-    "last_updated": "October 28, 2026",
+    "last_updated": "November 29, 2026",
     "profiles": [
       {
         "network": "GitHub",
@@ -982,6 +982,8 @@
         "<i>Scalable:</i> Uses Apache Cassandra for horizontal scalability.",
         "<i>Graph Data Model:</i> Support for nodes with properties and typed relationships (edges).",
         "<i>RESTful API:</i> Clean HTTP endpoints for all graph operations.",
+        "<i>API Authentication:</i> Built-in API key authentication for secure access.",
+        "<i>Interactive Swagger UI:</i> Test endpoints directly in browser with authentication support.",
         "<i>Docker Support:</i> Easy development setup with Docker Compose.",
         "<i>Health Monitoring:</i> Built-in health check endpoints.",
         "<i>Error Handling:</i> Comprehensive error handling with proper HTTP status codes."
@@ -994,7 +996,15 @@
         "Docker-Compose": "mdi:docker"
       },
       "url": "",
-      "github": "https://github.com/seanvizm/rust-graph"
+      "github": "https://github.com/seanvizm/rust-graph",
+      "screenshots": [
+        { "file": "graph_api_1.png",              "label": "",     "path": "sshot/graph_db" },
+        { "file": "graph_api_2.png",              "label": "",     "path": "sshot/graph_db" },
+        { "file": "graph_db.tables.png",          "label": "",     "path": "sshot/graph_db" },
+        { "file": "graph_db.nodes.png",           "label": "",     "path": "sshot/graph_db" },
+        { "file": "graph_db.edges.png",           "label": "",     "path": "sshot/graph_db" },
+        { "file": "graph_db.edges_by_target.png", "label": "",     "path": "sshot/graph_db" }
+      ]
     }
 
   ]
