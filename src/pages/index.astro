@@ -11,6 +11,8 @@ import Education from "@/components/sections/Education.astro";
 import KeyboardManager from "@/components/KeyboardManager.astro";
 import ThemeSwitch from "@/components/ThemeSwitch.astro";
 import { hidden } from "@mycvdata";
+
+const navLinkClass = "whitespace-nowrap rounded-md px-3 py-2 text-sm text-skin-muted transition-colors hover:bg-skin-button-muted hover:text-skin-base focus-visible:outline focus-visible:outline-2 focus-visible:outline-skin-hue";
 ---
 
 <Layout title="Curriculum Vitae">
@@ -27,7 +29,16 @@ import { hidden } from "@mycvdata";
     <div
       class="slide-enter-content space-y-12 md:col-span-4 print:grid print:grid-cols-5 print:grid-flow-row print:gap-2 print:space-y-0"
     >
-      {!hidden.includes("projects") && <Projects className="print:hidden" />}
+      <nav
+        aria-label="Page sections"
+        class="sticky top-0 z-20 -mx-2 flex gap-2 overflow-x-auto border-b border-skin-muted/40 bg-skin-fill/90 px-2 py-3 backdrop-blur-md print:hidden"
+      >
+        {!hidden.includes("projects") && <a class={navLinkClass} href="#projects">Special Projects</a>}
+        {!hidden.includes("work") && <a class={navLinkClass} href="#experiences">Experiences</a>}
+        {!hidden.includes("skills") && <a class={navLinkClass} href="#top-skills">Top Skills</a>}
+        {!hidden.includes("certificates") && <a class={navLinkClass} href="#certificates">Certificates</a>}
+      </nav>
+      {!hidden.includes("projects") && <Projects className="!mt-4 print:hidden" />}
       {
         (
           <>

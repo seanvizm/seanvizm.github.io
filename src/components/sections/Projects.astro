@@ -11,7 +11,7 @@ const base_url = import.meta.env.BASE_URL;
 const project_url = base_url + 'projects/';
 ---
 
-<Section className={Astro.props.className} title="Special Projects">
+<Section id="projects" className={Astro.props.className} title="Special Projects">
   <div class="grid grid-cols-1 gap-3 md:grid-cols-1 print:flex print:flex-col">
     {
       projects && projects.map(
